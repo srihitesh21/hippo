@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# big ML / medical outputs
+*.pth
+*.nii
+*.nii.gz
+*.dcm
+
+# common output folders
+out/
+runs/
+
+# don’t ever commit nested .git folders
+**/.git/
