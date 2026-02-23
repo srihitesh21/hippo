@@ -1,0 +1,277 @@
+{
+  "volume_stats": [
+    {
+      "filename": "hippocampus_227.nii.gz",
+      "dice": 0.9258991766575184,
+      "jaccard": 0.8620225927918236
+    },
+    {
+      "filename": "hippocampus_332.nii.gz",
+      "dice": 0.9047907822922984,
+      "jaccard": 0.8261351052048727
+    },
+    {
+      "filename": "hippocampus_366.nii.gz",
+      "dice": 0.9110208360634255,
+      "jaccard": 0.8365824308062575
+    },
+    {
+      "filename": "hippocampus_225.nii.gz",
+      "dice": 0.9074614422676115,
+      "jaccard": 0.8305990080122091
+    },
+    {
+      "filename": "hippocampus_067.nii.gz",
+      "dice": 0.904823507669562,
+      "jaccard": 0.8261896726290922
+    },
+    {
+      "filename": "hippocampus_221.nii.gz",
+      "dice": 0.8394668788541874,
+      "jaccard": 0.7233459033253342
+    },
+    {
+      "filename": "hippocampus_124.nii.gz",
+      "dice": 0.8919100369251427,
+      "jaccard": 0.8049076037564374
+    },
+    {
+      "filename": "hippocampus_350.nii.gz",
+      "dice": 0.8792029887920298,
+      "jaccard": 0.7844444444444445
+    },
+    {
+      "filename": "hippocampus_329.nii.gz",
+      "dice": 0.8316558665379843,
+      "jaccard": 0.711824404059476
+    },
+    {
+      "filename": "hippocampus_038.nii.gz",
+      "dice": 0.8698830409356725,
+      "jaccard": 0.7697283311772316
+    },
+    {
+      "filename": "hippocampus_106.nii.gz",
+      "dice": 0.8966570507381639,
+      "jaccard": 0.81267302368502
+    },
+    {
+      "filename": "hippocampus_286.nii.gz",
+      "dice": 0.9379968203497615,
+      "jaccard": 0.8832335329341318
+    },
+    {
+      "filename": "hippocampus_145.nii.gz",
+      "dice": 0.9238636363636363,
+      "jaccard": 0.8585005279831045
+    },
+    {
+      "filename": "hippocampus_098.nii.gz",
+      "dice": 0.9189969330687353,
+      "jaccard": 0.8501335113484646
+    },
+    {
+      "filename": "hippocampus_070.nii.gz",
+      "dice": 0.8539430704619692,
+      "jaccard": 0.745114006514658
+    },
+    {
+      "filename": "hippocampus_204.nii.gz",
+      "dice": 0.9236667828511677,
+      "jaccard": 0.8581606217616581
+    },
+    {
+      "filename": "hippocampus_289.nii.gz",
+      "dice": 0.8857243319268636,
+      "jaccard": 0.794887977279899
+    },
+    {
+      "filename": "hippocampus_319.nii.gz",
+      "dice": 0.9014427961796383,
+      "jaccard": 0.8205697373288938
+    },
+    {
+      "filename": "hippocampus_335.nii.gz",
+      "dice": 0.8687837028160575,
+      "jaccard": 0.7680084745762712
+    },
+    {
+      "filename": "hippocampus_154.nii.gz",
+      "dice": 0.9364287940168277,
+      "jaccard": 0.880457075886317
+    },
+    {
+      "filename": "hippocampus_052.nii.gz",
+      "dice": 0.9253869969040248,
+      "jaccard": 0.8611351195620859
+    },
+    {
+      "filename": "hippocampus_265.nii.gz",
+      "dice": 0.9154375614552606,
+      "jaccard": 0.844061650045331
+    },
+    {
+      "filename": "hippocampus_058.nii.gz",
+      "dice": 0.9280645161290323,
+      "jaccard": 0.865783930183569
+    },
+    {
+      "filename": "hippocampus_387.nii.gz",
+      "dice": 0.8831083305893974,
+      "jaccard": 0.7906839622641509
+    },
+    {
+      "filename": "hippocampus_367.nii.gz",
+      "dice": 0.9048243001786778,
+      "jaccard": 0.8261909941266044
+    },
+    {
+      "filename": "hippocampus_133.nii.gz",
+      "dice": 0.9188699199274815,
+      "jaccard": 0.8499161542761319
+    },
+    {
+      "filename": "hippocampus_294.nii.gz",
+      "dice": 0.8935489034736673,
+      "jaccard": 0.8075810185185185
+    },
+    {
+      "filename": "hippocampus_356.nii.gz",
+      "dice": 0.8931220008724735,
+      "jaccard": 0.8068838675775092
+    },
+    {
+      "filename": "hippocampus_389.nii.gz",
+      "dice": 0.8959417273673257,
+      "jaccard": 0.8114985862393967
+    },
+    {
+      "filename": "hippocampus_223.nii.gz",
+      "dice": 0.9126296348913198,
+      "jaccard": 0.8392997125685916
+    },
+    {
+      "filename": "hippocampus_036.nii.gz",
+      "dice": 0.8940684297026744,
+      "jaccard": 0.8084301540124291
+    },
+    {
+      "filename": "hippocampus_155.nii.gz",
+      "dice": 0.9041331802525833,
+      "jaccard": 0.8250392875851231
+    },
+    {
+      "filename": "hippocampus_374.nii.gz",
+      "dice": 0.922551850879496,
+      "jaccard": 0.8562378167641326
+    },
+    {
+      "filename": "hippocampus_060.nii.gz",
+      "dice": 0.9127951844420436,
+      "jaccard": 0.8395797842135151
+    },
+    {
+      "filename": "hippocampus_077.nii.gz",
+      "dice": 0.8917378917378918,
+      "jaccard": 0.8046272493573264
+    },
+    {
+      "filename": "hippocampus_330.nii.gz",
+      "dice": 0.7844073190135242,
+      "jaccard": 0.6452879581151832
+    },
+    {
+      "filename": "hippocampus_166.nii.gz",
+      "dice": 0.9300233255581473,
+      "jaccard": 0.8691996262846465
+    },
+    {
+      "filename": "hippocampus_040.nii.gz",
+      "dice": 0.9108375863104173,
+      "jaccard": 0.8362734288864389
+    },
+    {
+      "filename": "hippocampus_174.nii.gz",
+      "dice": 0.9231182795698925,
+      "jaccard": 0.8572141787319022
+    },
+    {
+      "filename": "hippocampus_386.nii.gz",
+      "dice": 0.9223300970873787,
+      "jaccard": 0.8558558558558559
+    },
+    {
+      "filename": "hippocampus_251.nii.gz",
+      "dice": 0.8892153981780782,
+      "jaccard": 0.8005291005291005
+    },
+    {
+      "filename": "hippocampus_376.nii.gz",
+      "dice": 0.8888258650028361,
+      "jaccard": 0.7998979070954568
+    },
+    {
+      "filename": "hippocampus_216.nii.gz",
+      "dice": 0.9266272189349113,
+      "jaccard": 0.8632855567805954
+    },
+    {
+      "filename": "hippocampus_102.nii.gz",
+      "dice": 0.8980307526301592,
+      "jaccard": 0.8149326805385557
+    },
+    {
+      "filename": "hippocampus_176.nii.gz",
+      "dice": 0.9141483516483516,
+      "jaccard": 0.8418722327640734
+    },
+    {
+      "filename": "hippocampus_017.nii.gz",
+      "dice": 0.9158086008479709,
+      "jaccard": 0.8446927374301676
+    },
+    {
+      "filename": "hippocampus_108.nii.gz",
+      "dice": 0.9372005697267901,
+      "jaccard": 0.88182261208577
+    },
+    {
+      "filename": "hippocampus_372.nii.gz",
+      "dice": 0.9128041714947857,
+      "jaccard": 0.8395949906741274
+    },
+    {
+      "filename": "hippocampus_290.nii.gz",
+      "dice": 0.8787782373528475,
+      "jaccard": 0.7837684449489217
+    },
+    {
+      "filename": "hippocampus_099.nii.gz",
+      "dice": 0.8596795985331017,
+      "jaccard": 0.7538930264048748
+    },
+    {
+      "filename": "hippocampus_156.nii.gz",
+      "dice": 0.8983193277310925,
+      "jaccard": 0.8154080854309688
+    },
+    {
+      "filename": "hippocampus_373.nii.gz",
+      "dice": 0.9142061281337047,
+      "jaccard": 0.8419702411493073
+    }
+  ],
+  "overall": {
+    "mean_dice": 0.9002730717754923,
+    "mean_jaccard": 0.8198070372404991
+  },
+  "config": {
+    "name": "Basic_unet",
+    "root_dir": "/home/workspace/out/",
+    "n_epochs": 10,
+    "learning_rate": 0.0002,
+    "batch_size": 8,
+    "patch_size": 64,
+    "test_results_dir": "../out"
+  }
+}
